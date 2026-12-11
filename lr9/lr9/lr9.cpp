@@ -36,3 +36,4 @@ int main()
     printf("Результат для В: %d\n", (int)b_equal(x, y, z));
     return 0;
 }
+// txt
