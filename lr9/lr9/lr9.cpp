@@ -29,6 +29,9 @@ int main()
     printf("Введіть Z: ");
     scanf_s("%lf", &z);
 
+    //changes below
+    printf("git");
+
     printf("Результат для А: %d\n", (int)a_equal(x, y, z));
     printf("Результат для В: %d\n", (int)b_equal(x, y, z));
     return 0;
